@@ -33,7 +33,7 @@
     "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-cypress": "^7.3.0",
     "eslint-plugin-prettier": "^5.5.7",
-    "eslint-plugin-vue": "^10.13.0",
+    "eslint-plugin-vue": "^10.14.0",
     "eslint-plugin-vuetify": "^2.7.3",
     "globals": "^17.15.0",
     "postcss-100vh-fix": "^2.0.0",
