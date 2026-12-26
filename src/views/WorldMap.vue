@@ -88,11 +88,11 @@ import {
   Marker,
   TileLayer,
 } from "leaflet";
-// import {
-//   createElement,
-//   Icon as ExtraIcon,
-//   PinCirclePanel,
-// } from "leaflet-extra-markers";
+import {
+  createElement,
+  Icon as ExtraIcon,
+  PinCirclePanel,
+} from "leaflet-extra-markers";
 import mapDrawer from "@/components/mapDrawer.vue";
 import { standardizeColor as sColor } from "@/helpers/colors.js";
 
